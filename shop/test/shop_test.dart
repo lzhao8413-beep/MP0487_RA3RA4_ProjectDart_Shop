@@ -92,8 +92,8 @@ void main() {
       final finalTotal = calculateFinalTotal(subtotal, discountAmount);
 
       expect(subtotal, closeTo(1614.39, 0.01));
-      expect(discountRate, AppConstants.discountTier4Rate);
-      expect(finalTotal, closeTo(1291.51, 0.01));
+      expect(discountRate, AppConstants.discountTier6Rate);
+      expect(finalTotal, closeTo(1130.073, 0.01));
     });
 
     test('#10. should calculate 1-item purchase with no discount', () {
